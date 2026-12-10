@@ -1,0 +1,13 @@
+name: hw4_wine
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - spyder=6
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - notebook
+  - nbconvert
+  - ipykernel
